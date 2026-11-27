@@ -13,6 +13,7 @@ Greedy de novo assembly – live visualiser (tkinter, stdlib only)
 
 Run:  python assembly_viz.py
 """
+import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
